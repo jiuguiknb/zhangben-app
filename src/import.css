@@ -1,0 +1,9 @@
+.mapping-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.import-review{width:min(720px,100%)}
+.import-rows{max-height:min(50vh,440px);overflow:auto;border:1px solid #eef0ed;border-radius:7px}
+.import-row{display:grid;grid-template-columns:1fr auto;gap:5px 12px;padding:10px 12px;border-bottom:1px solid #f0f2ef;font-size:11px}
+.import-row:last-child{border:0}
+.import-row small{grid-column:1/-1;color:#a27734;font-size:10px}
+.danger-button{color:#aa5148;border-color:#e7c9c5}
+.top-actions .import-button{height:34px;font-size:10px}
+@media(max-width:650px){.top-actions{gap:8px}.top-actions .import-button{padding:0 8px;font-size:9px}.mapping-grid{grid-template-columns:1fr}.import-review .modal-foot{flex-wrap:wrap}}

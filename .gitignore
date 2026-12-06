@@ -1,0 +1,7 @@
+node_modules/
+dist/
+android/
+*.tsbuildinfo
+.env
+coverage/
+*.log
